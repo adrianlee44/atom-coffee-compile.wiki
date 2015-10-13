@@ -16,6 +16,6 @@ Available options are:
 Sample config:
 ```coffee
 cwd: 'src'
-dest: 'bin'
+destination: 'bin'
 compileOnSave: true
 ```
